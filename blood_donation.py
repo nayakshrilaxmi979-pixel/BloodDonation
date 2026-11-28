@@ -1,4 +1,5 @@
 # Blood Donation Eligibility
+import sys
 
 def check_eligibility(age, weight):
     if 18 <= age <= 65 and weight >= 50:
@@ -6,9 +7,8 @@ def check_eligibility(age, weight):
     else:
         return "Not eligible for blood donation"
 
-
-age = int(input("Enter age: "))
-weight = float(input("Enter weight in kg: "))
+age = int(sys.argv[1])
+weight = float(sys.argv[2])
 
 result = check_eligibility(age, weight)
 
