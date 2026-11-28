@@ -7,6 +7,7 @@ def check_eligibility(age, weight):
     else:
         return "Not eligible for blood donation"
 
+
 if __name__ == "__main__":
     age = int(sys.argv[1])
     weight = float(sys.argv[2])
@@ -17,4 +18,3 @@ if __name__ == "__main__":
     print("Age:", age)
     print("Weight:", weight, "kg")
     print("Eligibility Status:", result)
-print("Eligibility Status:", result)
